@@ -11,7 +11,7 @@ import lombok.Setter;
 @Table(name = "address")
 @Getter
 @Setter
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@NoArgsConstructor
 public class Address extends BaseEntity{
 
     @Id

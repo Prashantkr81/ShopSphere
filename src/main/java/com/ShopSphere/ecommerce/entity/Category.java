@@ -10,7 +10,7 @@ import lombok.Setter;
 @Table(name = "categories")
 @Getter
 @Setter
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@NoArgsConstructor
 public class Category extends BaseEntity{
 
     @Id
